@@ -1,1 +1,1 @@
-Welcome to the BOUN-SWE573 wiki!
+This wiki contains research and project documentation for the SWE573 course.
